@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Usman Abbas | GIS Professional</title>
+<meta name="description" content="Portfolio of Usman Abbas, GIS professional in Lahore: geospatial modeling, remote sensing, drone and LiDAR mapping, Python.">
+<style>
+:root{
+  --bg:#F2F5F3; --ink:#13261F; --mute:#52665E; --line:#CFD9D3; --panel:#FFFFFF;
+  --accent:#1F5FBF; --accent-ink:#FFFFFF; --soft:#E3EBE6;
+  color-scheme: light;
+}
+@media (prefers-color-scheme: dark){
+  :root{
+    --bg:#0E1916; --ink:#E4EEE9; --mute:#9DB3AA; --line:#27403A; --panel:#14241F;
+    --accent:#6FA8FF; --accent-ink:#0E1916; --soft:#1B2F29;
+    color-scheme: dark;
+  }
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);
+  font:16px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
+h1,h2,h3{font-family:"Iowan Old Style","Palatino Linotype",Palatino,Georgia,serif;line-height:1.15;margin:0}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:4px}
+.wrap{max-width:960px;margin:0 auto;padding:0 22px}
+nav{display:flex;justify-content:space-between;align-items:center;padding:20px 0;font-size:15px}
+nav b{font-family:Georgia,serif;font-size:18px}
+nav div a{margin-left:20px;text-decoration:none;color:var(--mute)}
+nav div a:hover{color:var(--ink)}
+.hero{padding:44px 0 28px}
+.hero h1{font-size:clamp(40px,8vw,76px);letter-spacing:-.02em}
+.lead{font-family:Georgia,serif;font-size:clamp(21px,3.2vw,30px);line-height:1.3;max-width:24em;margin:18px 0 14px}
+.sub{color:var(--mute);max-width:40em;margin:0 0 26px}
+.btn{display:inline-block;padding:11px 20px;border-radius:8px;border:1.5px solid var(--ink);
+  background:transparent;color:var(--ink);font:600 15px/1 inherit;text-decoration:none;cursor:pointer;margin:0 10px 10px 0}
+.btn.primary{background:var(--accent);border-color:var(--accent);color:var(--accent-ink)}
+.btn:hover{transform:translateY(-1px)}
+.mapbox{margin:8px 0 0;border:1px solid var(--line);border-radius:14px;overflow:hidden;background:var(--panel)}
+#map{display:block;width:100%;height:340px;touch-action:pan-y;cursor:crosshair}
+.bar{display:flex;flex-wrap:wrap;gap:6px 22px;justify-content:space-between;padding:10px 16px;
+  border-top:1px solid var(--line);font-size:13px;color:var(--mute)}
+#readout{font-variant-numeric:tabular-nums;color:var(--ink)}
+.key i{display:inline-block;width:11px;height:11px;border-radius:2px;margin:0 5px -1px 0}
+section{padding:56px 0 8px}
+h2{font-size:clamp(28px,4.5vw,38px);margin-bottom:22px}
+.tabs{display:grid;grid-template-columns:270px 1fr;gap:26px}
+.tablist{display:flex;flex-direction:column;gap:8px}
+.tab{text-align:left;padding:14px 16px;border:1px solid var(--line);border-radius:10px;background:var(--panel);
+  color:var(--ink);font:inherit;cursor:pointer}
+.tab small{display:block;color:var(--mute);font-size:13px}
+.tab[aria-selected="true"]{border-color:var(--accent);box-shadow:inset 4px 0 0 var(--accent)}
+.panel{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:24px 26px}
+.panel h3{font-size:24px}
+.panel .where{color:var(--mute);margin:4px 0 14px}
+.panel ul{margin:0;padding-left:20px}
+.panel li{margin:0 0 8px;max-width:62ch}
+.proj{display:grid;grid-template-columns:1fr 1fr;gap:0;border:1px solid var(--line);border-radius:14px;overflow:hidden;background:var(--panel)}
+.proj>div{padding:28px}
+.proj .nums{background:var(--soft);display:flex;flex-direction:column;justify-content:center;gap:18px}
+.num{font-family:Georgia,serif;font-size:clamp(38px,6vw,56px);line-height:1}
+.num span{display:block;font:14px/1.4 -apple-system,"Segoe UI",sans-serif;color:var(--mute);margin-top:4px}
+.proj h3{font-size:26px;margin-bottom:10px}
+.proj p{margin:0 0 12px;max-width:46ch}
+.filters{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:18px}
+.chip{padding:7px 14px;border-radius:999px;border:1px solid var(--line);background:var(--panel);color:var(--ink);font:14px inherit;cursor:pointer}
+.chip[aria-pressed="true"]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.skills{display:flex;flex-wrap:wrap;gap:10px}
+.skill{padding:8px 14px;border-radius:8px;background:var(--panel);border:1px solid var(--line);transition:opacity .2s}
+.skill.dim{opacity:.22}
+.edu{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.edu div{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:20px 22px}
+.edu h3{font-size:21px}
+.edu p{margin:6px 0 0;color:var(--mute)}
+.contact{padding:56px 0 64px}
+.contact p{max-width:40em;color:var(--mute)}
+footer{border-top:1px solid var(--line);padding:20px 0 34px;color:var(--mute);font-size:14px}
+@media (max-width:760px){
+  .tabs,.proj,.edu{grid-template-columns:1fr}
+  .tablist{flex-direction:row;overflow-x:auto}
+  .tab{min-width:210px}
+  nav div a{margin-left:14px}
+  #map{height:280px}
+}
+@media (prefers-reduced-motion: reduce){html{scroll-behavior:auto}.btn:hover{transform:none}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <nav>
+    <b>Usman Abbas</b>
+    <div><a href="#experience">Experience</a><a href="#work">Project</a><a href="#skills">Skills</a><a href="#contact">Contact</a></div>
+  </nav>
+
+  <header class="hero">
+    <h1>Usman Abbas</h1>
+    <p class="lead">I turn drone, LiDAR and satellite data into maps that planners can act on.</p>
+    <p class="sub">Assistant Director, Geospatial Modeling at the Forestry, Wildlife &amp; Fisheries Department, Punjab. Over six years of spatial analysis, remote sensing and field data work in Lahore.</p>
+    <a class="btn primary" href="#work">See my project</a>
+    <a class="btn" href="mailto:Usmanspsc@gmail.com">Email me</a>
+
+    <div class="mapbox">
+      <canvas id="map" aria-label="Interactive raster map. Move the pointer to swap a vegetation layer for an elevation layer." role="img"></canvas>
+      <div class="bar">
+        <span>Move over the map to swap vegetation for elevation</span>
+        <span class="key"><i style="background:#4E8F57"></i>Vegetation <i style="background:#2F6F9F;margin-left:12px"></i>Elevation</span>
+        <span id="readout">31.5204° N, 74.3587° E</span>
+      </div>
+    </div>
+    <p style="font-size:13px;color:var(--mute);margin:8px 2px 0">Illustrative raster generated in your browser. Coordinates follow the pointer around Lahore.</p>
+  </header>
+
+  <section id="experience">
+    <h2>Experience</h2>
+    <div class="tabs">
+      <div class="tablist" role="tablist" aria-label="Roles">
+        <button class="tab" role="tab" id="t0" aria-selected="true" aria-controls="p0">Assistant Director, Geospatial Modeling<small>Mar 2025 to present</small></button>
+        <button class="tab" role="tab" id="t1" aria-selected="false" aria-controls="p1" tabindex="-1">GIS Analyst, PULSE Project<small>Aug 2024 to Feb 2025</small></button>
+        <button class="tab" role="tab" id="t2" aria-selected="false" aria-controls="p2" tabindex="-1">GIS Research Associate<small>Mar 2022 to Aug 2024</small></button>
+        <button class="tab" role="tab" id="t3" aria-selected="false" aria-controls="p3" tabindex="-1">Monitoring Officer<small>Aug 2017 to Dec 2019</small></button>
+      </div>
+      <div>
+        <div class="panel" role="tabpanel" id="p0" aria-labelledby="t0">
+          <h3>Assistant Director, Geospatial Modeling</h3>
+          <p class="where">Forestry, Wildlife &amp; Fisheries Department, Punjab</p>
+          <ul>
+            <li>Lead geospatial modeling that supports conservation and management decisions.</li>
+            <li>Direct field data acquisition with multispectral drones and LiDAR to build elevation and land cover models.</li>
+            <li>Wrote the GIS protocols that keep the department’s spatial data standardized and reliable.</li>
+          </ul>
+        </div>
+        <div class="panel" role="tabpanel" id="p1" aria-labelledby="t1" hidden>
+          <h3>GIS Analyst</h3>
+          <p class="where">Punjab Urban Land Systems Enhancement (PULSE) Project</p>
+          <ul>
+            <li>Managed the full spatial data lifecycle, from collection and processing to final delivery.</li>
+            <li>Scanned, mosaicked and georeferenced imagery against ground truthing to build accurate urban land records.</li>
+            <li>Produced maps and visualizations for urban planning and land use assessment.</li>
+          </ul>
+        </div>
+        <div class="panel" role="tabpanel" id="p2" aria-labelledby="t2" hidden>
+          <h3>GIS Research Associate</h3>
+          <p class="where">The Urban Unit</p>
+          <ul>
+            <li>Mapped SO₂, NO₂, CO and Aerosol Index from satellite data processed in Google Earth Engine.</li>
+            <li>Led survey teams for the 200 Cities infrastructure project and regional water and sanitation planning, and drew the resulting infrastructure maps.</li>
+            <li>Built cadastral maps for the Survey of Pakistan project and ran the Gujranwala Master Plan land use survey with full topology checks.</li>
+            <li>Coordinated the DG Khan flood survey of house damage with three departments and reported results by Mauza.</li>
+          </ul>
+        </div>
+        <div class="panel" role="tabpanel" id="p3" aria-labelledby="t3" hidden>
+          <h3>Monitoring Officer</h3>
+          <p class="where">Centre for Strategic Research, Evaluation &amp; Development</p>
+          <ul>
+            <li>Ran mobile field surveys for large-scale consumer data collection (WSSP and WASA) across Peshawar, Lahore and Gujranwala.</li>
+            <li>Updated vector data in the GIS right after each field collection so the records stayed accurate.</li>
+            <li>Supervised survey teams and enforced quality control so the data was spatially accurate.</li>
+            <li>Conducted field surveys for land acquisition records and managed the related GIS data in hard and soft copy.</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="work">
+    <h2>Project</h2>
+    <div class="proj">
+      <div>
+        <h3>Balochistan School Analysis</h3>
+        <p>A spatial join of school locations and Union Council boundaries. It counts schools in every UC, finds the UCs with none, checks the counts against existing data and publishes an interactive map.</p>
+        <p style="color:var(--mute)">Python, GeoPandas, Folium</p>
+        <a class="btn primary" href="https://usmanspsc.github.io/Balochistan-School-Analysis-by-Python/">Open the live map</a>
+        <a class="btn" href="https://github.com/usmanspsc/Balochistan-School-Analysis-by-Python">View the code</a>
+      </div>
+      <div class="nums">
+        <div class="num">13,154<span>school locations</span></div>
+        <div class="num">592<span>Union Councils</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="skills">
+    <h2>Skills</h2>
+    <div class="filters" role="group" aria-label="Filter skills">
+      <button class="chip" aria-pressed="true" data-f="all">All</button>
+      <button class="chip" aria-pressed="false" data-f="gis">GIS software</button>
+      <button class="chip" aria-pressed="false" data-f="rs">Remote sensing</button>
+      <button class="chip" aria-pressed="false" data-f="code">Programming</button>
+      <button class="chip" aria-pressed="false" data-f="core">Core methods</button>
+    </div>
+    <div class="skills">
+      <span class="skill" data-c="gis">ArcGIS Pro</span><span class="skill" data-c="gis">ArcMap</span><span class="skill" data-c="gis">ArcGIS Online</span><span class="skill" data-c="gis">QGIS</span><span class="skill" data-c="gis">Google Earth Engine</span>
+      <span class="skill" data-c="rs">ERDAS Imagine</span><span class="skill" data-c="rs">SNAP</span><span class="skill" data-c="rs">Drone mapping</span><span class="skill" data-c="rs">LiDAR processing</span><span class="skill" data-c="rs">Image processing</span>
+      <span class="skill" data-c="code">Python</span><span class="skill" data-c="code">GeoPandas</span><span class="skill" data-c="code">Folium</span><span class="skill" data-c="code">MATLAB</span><span class="skill" data-c="code">SQL</span>
+      <span class="skill" data-c="core">Spatial analysis</span><span class="skill" data-c="core">Cartography</span><span class="skill" data-c="core">Georeferencing</span><span class="skill" data-c="core">Cadastral mapping</span><span class="skill" data-c="core">Digitization</span><span class="skill" data-c="core">Quality control</span>
+    </div>
+  </section>
+
+  <section id="education">
+    <h2>Education</h2>
+    <div class="edu">
+      <div><h3>M.Phil. in Space Science</h3><p>University of the Punjab, Lahore<br>2023 to 2025</p></div>
+      <div><h3>M.Sc. in Space Science</h3><p>University of the Punjab, Lahore<br>2014 to 2016</p></div>
+    </div>
+  </section>
+
+  <section class="contact" id="contact">
+    <h2>Let’s talk about your spatial data</h2>
+    <p>I’m based in Lahore, Pakistan. Write to me about GIS, drone and LiDAR mapping, Google Earth Engine or Python for geospatial work.</p>
+    <button class="btn primary" id="copy" type="button">Copy email address</button>
+    <a class="btn" href="https://github.com/usmanspsc">GitHub</a>
+    <a class="btn" href="https://www.linkedin.com/in/YOUR-LINKEDIN-USERNAME">LinkedIn</a>
+  </section>
+  <footer>© 2026 Usman Abbas</footer>
+</div>
+
+<script>
+(function(){
+  /* ---------- Hero raster map ---------- */
+  var cv=document.getElementById('map'),ctx=cv.getContext('2d'),read=document.getElementById('readout');
+  var CELL=9,R=110,W=0,H=0,cols=0,rows=0,ndvi=[],elev=[],base=document.createElement('canvas'),dpr=1,active=false;
+  var reduce=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  function hash(x,y,s){var h=x*374761393+y*668265263+s*982451653;h=(h^(h>>>13))*1274126177;return((h^(h>>>16))>>>0)/4294967295}
+  function sm(t){return t*t*(3-2*t)}
+  function vn(x,y,s){var xi=Math.floor(x),yi=Math.floor(y),xf=sm(x-xi),yf=sm(y-yi),
+    a=hash(xi,yi,s),b=hash(xi+1,yi,s),c=hash(xi,yi+1,s),d=hash(xi+1,yi+1,s);return a+(b-a)*xf+(c-a)*yf+(a-b-c+d)*xf*yf}
+  function fbm(x,y,s){return .55*vn(x,y,s)+.3*vn(x*2,y*2,s+1)+.15*vn(x*4,y*4,s+2)}
+  function hex(h){return[1,3,5].map(function(i){return parseInt(h.substr(i,2),16)})}
+  function ramp(st,t){t=Math.min(1,Math.max(0,t));var n=st.length-1,i=Math.min(n-1,Math.floor(t*n)),f=t*n-i,a=st[i],b=st[i+1];
+    return'rgb('+a.map(function(v,k){return Math.round(v+(b[k]-v)*f)}).join(',')+')'}
+  var NDVI=['#D9C79A','#C5CF8B','#8FB36B','#4E8F57','#256B47'].map(hex);
+  var ELEV=['#1D3F73','#2F6F9F','#7DB7C9','#E8D9A0','#C98A4B','#8A4B2D'].map(hex);
+  function build(){
+    var r=cv.getBoundingClientRect();dpr=Math.min(2,window.devicePixelRatio||1);W=r.width;H=r.height;
+    cv.width=W*dpr;cv.height=H*dpr;ctx.setTransform(dpr,0,0,dpr,0,0);
+    base.width=W*dpr;base.height=H*dpr;var b=base.getContext('2d');b.setTransform(dpr,0,0,dpr,0,0);
+    cols=Math.ceil(W/CELL);rows=Math.ceil(H/CELL);ndvi=[];elev=[];
+    for(var y=0;y<rows;y++)for(var x=0;x<cols;x++){
+      var i=y*cols+x,nx=x/18,ny=y/18;
+      ndvi[i]=ramp(NDVI,(fbm(nx,ny,3)-.2)/.6);
+      elev[i]=ramp(ELEV,Math.round((fbm(nx*.8+40,ny*.8,11)-.2)/.6*12)/12);
+      b.fillStyle=ndvi[i];b.fillRect(x*CELL,y*CELL,CELL-1,CELL-1);
+    }
+    draw(W/2,H/2);
+  }
+  function draw(px,py){
+    ctx.clearRect(0,0,W,H);ctx.drawImage(base,0,0,W,H);
+    var x0=Math.max(0,Math.floor((px-R)/CELL)),x1=Math.min(cols-1,Math.floor((px+R)/CELL)),
+        y0=Math.max(0,Math.floor((py-R)/CELL)),y1=Math.min(rows-1,Math.floor((py+R)/CELL));
+    for(var y=y0;y<=y1;y++)for(var x=x0;x<=x1;x++){
+      var dx=x*CELL+CELL/2-px,dy=y*CELL+CELL/2-py;
+      if(dx*dx+dy*dy<R*R){ctx.fillStyle=elev[y*cols+x];ctx.fillRect(x*CELL,y*CELL,CELL-1,CELL-1)}
+    }
+    ctx.lineWidth=2;ctx.strokeStyle='rgba(255,255,255,.95)';ctx.beginPath();ctx.arc(px,py,R,0,Math.PI*2);ctx.stroke();
+    ctx.lineWidth=1;ctx.strokeStyle='rgba(0,0,0,.35)';ctx.beginPath();ctx.arc(px,py,R+1.5,0,Math.PI*2);ctx.stroke();
+    var lat=31.5204+(.5-py/H)*.6,lon=74.3587+(px/W-.5)*1.2;
+    read.textContent=Math.abs(lat).toFixed(4)+'° N, '+Math.abs(lon).toFixed(4)+'° E';
+  }
+  cv.addEventListener('pointermove',function(e){active=true;var r=cv.getBoundingClientRect();draw(e.clientX-r.left,e.clientY-r.top)});
+  function idle(t){if(!active)draw(W*(.5+.3*Math.cos(t/2600)),H*(.5+.25*Math.sin(t/1900)));requestAnimationFrame(idle)}
+  build();window.addEventListener('resize',build);
+  if(!reduce)requestAnimationFrame(idle);
+
+  /* ---------- Experience tabs ---------- */
+  var tabs=[].slice.call(document.querySelectorAll('[role=tab]')),panels=[].slice.call(document.querySelectorAll('[role=tabpanel]'));
+  function sel(i){tabs.forEach(function(t,k){t.setAttribute('aria-selected',k===i);t.tabIndex=k===i?0:-1;panels[k].hidden=k!==i});tabs[i].focus()}
+  tabs.forEach(function(t,i){
+    t.addEventListener('click',function(){sel(i)});
+    t.addEventListener('keydown',function(e){
+      var d=e.key==='ArrowDown'||e.key==='ArrowRight'?1:e.key==='ArrowUp'||e.key==='ArrowLeft'?-1:0;
+      if(d){e.preventDefault();sel((i+d+tabs.length)%tabs.length)}});
+  });
+
+  /* ---------- Skill filter ---------- */
+  var chips=[].slice.call(document.querySelectorAll('.chip')),skills=[].slice.call(document.querySelectorAll('.skill'));
+  chips.forEach(function(c){c.addEventListener('click',function(){
+    chips.forEach(function(o){o.setAttribute('aria-pressed',o===c)});
+    skills.forEach(function(s){s.classList.toggle('dim',c.dataset.f!=='all'&&s.dataset.c!==c.dataset.f)});
+  })});
+
+  /* ---------- Copy email ---------- */
+  var cp=document.getElementById('copy');
+  cp.addEventListener('click',function(){
+    function done(){cp.textContent='Copied';setTimeout(function(){cp.textContent='Copy email address'},1800)}
+    try{navigator.clipboard.writeText('Usmanspsc@gmail.com').then(done,function(){location.href='mailto:Usmanspsc@gmail.com'})}
+    catch(e){location.href='mailto:Usmanspsc@gmail.com'}
+  });
+})();
+</script>
+</body>
+</html>
