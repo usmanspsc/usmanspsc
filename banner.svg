@@ -1,102 +1,85 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1500" height="500" viewBox="0 0 1500 500" role="img" aria-labelledby="title desc">
-  <title id="title">Usman Abbas — GIS and Geospatial Modeling</title>
-  <desc id="desc">Professional GitHub profile banner for Usman Abbas, Assistant Director Geospatial Modeling, featuring GIS, remote sensing, drone mapping and LiDAR themes.</desc>
-
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-labelledby="title desc">
+  <title id="title">Usman Abbas — GIS, Remote Sensing and Geospatial Modeling</title>
+  <desc id="desc">A light sky-blue geospatial banner featuring a satellite, stars, orbital paths, topographic contours, a map grid, and Earth observation imagery motifs.</desc>
   <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#0b1420"/>
-      <stop offset=".55" stop-color="#101f2b"/>
-      <stop offset="1" stop-color="#142c36"/>
+    <linearGradient id="sky" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#dff5ff"/>
+      <stop offset="0.55" stop-color="#b9e7fa"/>
+      <stop offset="1" stop-color="#8ed0f0"/>
     </linearGradient>
-    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0" stop-color="#78d69a"/>
-      <stop offset="1" stop-color="#55b9c7"/>
+    <linearGradient id="panel" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#eafaff"/>
+      <stop offset="1" stop-color="#a7dff5"/>
     </linearGradient>
-    <radialGradient id="glow">
-      <stop offset="0" stop-color="#3b9b9c" stop-opacity=".22"/>
-      <stop offset="1" stop-color="#3b9b9c" stop-opacity="0"/>
-    </radialGradient>
-    <pattern id="grid" width="42" height="42" patternUnits="userSpaceOnUse">
-      <path d="M42 0H0V42" fill="none" stroke="#9bc7cb" stroke-opacity=".075" stroke-width="1"/>
-      <circle cx="0" cy="0" r="1.4" fill="#9bc7cb" fill-opacity=".18"/>
+    <linearGradient id="earth" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#4c9fc5"/>
+      <stop offset="1" stop-color="#17658e"/>
+    </linearGradient>
+    <pattern id="grid" width="34" height="34" patternUnits="userSpaceOnUse">
+      <path d="M34 0H0V34" fill="none" stroke="#ffffff" stroke-opacity=".42" stroke-width="1"/>
     </pattern>
-    <clipPath id="clip">
-      <rect x="16" y="16" width="1468" height="468" rx="25"/>
-    </clipPath>
+    <clipPath id="globeClip"><circle cx="1010" cy="238" r="116"/></clipPath>
   </defs>
 
-  <rect width="1500" height="500" rx="30" fill="#e9eef0"/>
-  <g clip-path="url(#clip)">
-    <rect x="16" y="16" width="1468" height="468" rx="25" fill="url(#bg)"/>
-    <rect x="16" y="16" width="1468" height="468" fill="url(#grid)"/>
-    <circle cx="1200" cy="240" r="340" fill="url(#glow)"/>
+  <rect width="1200" height="360" rx="24" fill="url(#sky)"/>
+  <rect width="1200" height="360" rx="24" fill="url(#grid)"/>
 
-    <!-- Subtle topographic contours -->
-    <g fill="none" stroke="#70c7ae" stroke-opacity=".19" stroke-width="1.6">
-      <path d="M880 500 C930 420 900 365 980 315 S1100 260 1080 180 1150 85 1250 80 1400 120 1510 40"/>
-      <path d="M840 500 C900 410 865 350 950 295 S1060 250 1045 175 1125 65 1245 58 1410 98 1510 15"/>
-      <path d="M925 500 C980 435 955 375 1020 335 S1145 280 1125 205 1190 125 1280 115 1415 145 1515 78"/>
-      <path d="M1010 500 C1050 445 1035 400 1095 365 S1210 315 1190 245 1260 165 1345 160 1445 185 1510 130"/>
-    </g>
-
-    <!-- Satellite orbit -->
-    <ellipse cx="1225" cy="205" rx="220" ry="76" transform="rotate(-24 1225 205)"
-             fill="none" stroke="#75d59c" stroke-width="2" stroke-dasharray="8 11" stroke-opacity=".7"/>
-    <path d="M1010 365 C1135 300 1265 210 1495 55" fill="none" stroke="#7fc6d0" stroke-width="3" stroke-opacity=".35"/>
-    <path d="M1060 430 C1195 350 1345 255 1500 160" fill="none" stroke="#7fc6d0" stroke-width="2" stroke-opacity=".25"/>
-
-    <!-- Satellite -->
-    <g transform="translate(1300 128) rotate(-24)">
-      <rect x="-17" y="-12" width="34" height="24" rx="3" fill="#d8e5e7" stroke="#8caeb4" stroke-width="1.5"/>
-      <rect x="-58" y="-10" width="34" height="20" fill="#76b7c2" stroke="#c2e1e2" stroke-width="1"/>
-      <path d="M-52 -10V10 M-41 -10V10 M-30 -10V10" stroke="#d9eff0" stroke-opacity=".65"/>
-      <rect x="24" y="-10" width="34" height="20" fill="#76b7c2" stroke="#c2e1e2" stroke-width="1"/>
-      <path d="M30 -10V10 M41 -10V10 M52 -10V10" stroke="#d9eff0" stroke-opacity=".65"/>
-      <path d="M0 -12V-25 M-5 -25H5" stroke="#d8e5e7" stroke-width="2"/>
-      <circle cx="0" cy="-27" r="3" fill="#78d69a"/>
-    </g>
-
-    <!-- Mapping / LiDAR points -->
-    <g fill="#8bd9d1">
-      <circle cx="1080" cy="270" r="5"/><circle cx="1150" cy="315" r="3"/>
-      <circle cx="1198" cy="120" r="4"/><circle cx="1375" cy="255" r="5"/>
-      <circle cx="1435" cy="205" r="3"/><circle cx="1280" cy="365" r="4"/>
-      <circle cx="1340" cy="320" r="2.5"/><circle cx="1450" cy="95" r="3"/>
-    </g>
-    <g stroke="#a5d9d5" stroke-width="1.5" stroke-opacity=".7">
-      <path d="M1120 95v24 M1108 107h24"/>
-      <path d="M1410 350v24 M1398 362h24"/>
-      <path d="M1260 65v18 M1251 74h18"/>
-    </g>
-    <g fill="#e4f1ef" opacity=".55">
-      <circle cx="70" cy="55" r="2"/><circle cx="260" cy="62" r="2.5"/>
-      <circle cx="520" cy="45" r="1.8"/><circle cx="760" cy="85" r="2"/>
-      <circle cx="930" cy="50" r="2.5"/><circle cx="1470" cy="55" r="2"/>
-      <circle cx="980" cy="430" r="2"/><circle cx="1450" cy="440" r="2.2"/>
-    </g>
-
-    <!-- Text panel -->
-    <text x="105" y="112" fill="#83d69c" font-family="Arial, Helvetica, sans-serif"
-          font-size="21" font-weight="600" letter-spacing="6">GIS  ·  GEOSPATIAL MODELING  ·  REMOTE SENSING</text>
-
-    <text x="100" y="220" fill="#f4f7f8" font-family="Arial, Helvetica, sans-serif"
-          font-size="82" font-weight="700" letter-spacing="-2">Usman Abbas</text>
-
-    <rect x="103" y="250" width="7" height="48" rx="3.5" fill="url(#accent)"/>
-    <text x="132" y="285" fill="#e7eff0" font-family="Arial, Helvetica, sans-serif"
-          font-size="36" font-weight="600">Assistant Director</text>
-    <text x="132" y="326" fill="#9bd8bd" font-family="Arial, Helvetica, sans-serif"
-          font-size="31" font-weight="500">Geospatial Modeling</text>
-
-    <text x="105" y="390" fill="#b8c8ce" font-family="Arial, Helvetica, sans-serif"
-          font-size="21" font-weight="400">Drone Mapping  ·  LiDAR  ·  ArcGIS  ·  Google Earth Engine  ·  Python</text>
-
-    <rect x="105" y="418" width="660" height="2" rx="1" fill="url(#accent)" opacity=".8"/>
-    <text x="105" y="455" fill="#91a8b2" font-family="Arial, Helvetica, sans-serif"
-          font-size="20" letter-spacing="1.2">6+ YEARS EXPERIENCE  ·  LAHORE, PAKISTAN</text>
-    <text x="1390" y="455" text-anchor="end" fill="#6f8b96"
-          font-family="Arial, Helvetica, sans-serif" font-size="14" letter-spacing="2">GEOSPATIAL / 01</text>
+  <!-- Subtle topographic contour lines -->
+  <g fill="none" stroke="#3b91b8" stroke-width="1.5" opacity=".22">
+    <path d="M-30 265C70 190 135 205 205 255s130 65 205 6 120-80 195-38 110 67 175 18 135-65 220-22 125 44 260-24"/>
+    <path d="M-35 286C65 211 138 229 205 277s130 62 208 8 120-75 194-34 111 62 174 17 137-59 221-18 128 38 258-29"/>
+    <path d="M-40 307C62 234 140 249 208 298s132 61 210 10 121-70 193-30 111 57 174 16 138-55 222-14 130 32 257-34"/>
+    <path d="M600-25c-50 68-45 110 12 148s70 73 26 119-38 83 22 125"/>
+    <path d="M636-30c-49 69-43 111 15 151s68 71 27 116-35 84 24 128"/>
   </g>
-  <rect x="16.75" y="16.75" width="1466.5" height="466.5" rx="24.5"
-        fill="none" stroke="#b7cbd0" stroke-opacity=".35" stroke-width="1.5"/>
+
+  <!-- Satellite orbit -->
+  <g fill="none" stroke="#287da5" stroke-width="2" opacity=".55">
+    <ellipse cx="910" cy="120" rx="205" ry="73" transform="rotate(-18 910 120)" stroke-dasharray="7 8"/>
+    <path d="M770 30C835 2 946 5 1030 48" stroke-width="1.5"/>
+  </g>
+
+  <!-- Satellite body and solar panels -->
+  <g transform="translate(875 73) rotate(-18)">
+    <rect x="-27" y="-18" width="54" height="36" rx="6" fill="#f4fbff" stroke="#246b91" stroke-width="2"/>
+    <rect x="-92" y="-23" width="55" height="46" rx="3" fill="url(#panel)" stroke="#246b91" stroke-width="2"/>
+    <rect x="37" y="-23" width="55" height="46" rx="3" fill="url(#panel)" stroke="#246b91" stroke-width="2"/>
+    <g stroke="#3a8bb3" stroke-width="1.2" opacity=".9">
+      <path d="M-74 -23V23M-56 -23V23M-92 -8H-37M-92 7H-37M55 -23V23M73 -23V23M37 -8H92M37 7H92"/>
+    </g>
+    <circle cx="0" cy="0" r="8" fill="#5aa8cc" stroke="#246b91" stroke-width="1.5"/>
+    <path d="M0 18V39M-8 39H8" stroke="#246b91" stroke-width="2" stroke-linecap="round"/>
+    <path d="M0 -18L0 -37" stroke="#246b91" stroke-width="2"/>
+    <circle cx="0" cy="-40" r="4" fill="#246b91"/>
+  </g>
+
+  <!-- Earth observation globe / raster and vector overlays -->
+  <circle cx="1010" cy="238" r="119" fill="#effaff" opacity=".65"/>
+  <g clip-path="url(#globeClip)">
+    <circle cx="1010" cy="238" r="116" fill="url(#earth)"/>
+    <path d="M900 178l40-23 35 12 15 28-20 17-35-6-25 22-25-13zM1005 135l31 13 10 29-18 16-29-12-14-25zM1060 213l36-12 33 19-8 33-31 15-20-20-25 2-12-19zM952 263l30-18 34 13 18 34-22 28-39-7-25-22z" fill="#8ed1ae" opacity=".9"/>
+    <path d="M890 240C935 208 965 218 1004 247s78 32 127-3M904 293c44-28 80-25 117 2s69 24 109-2" fill="none" stroke="#d7f5ff" stroke-width="3" opacity=".75"/>
+    <path d="M894 150V330M928 125V350M962 115V355M996 115V355M1030 115V355M1064 125V350M1098 150V330M880 170H1140M875 204H1145M875 238H1145M875 272H1145M880 306H1140" stroke="#e6f8ff" stroke-opacity=".35" stroke-width="1"/>
+    <path d="M900 190l38 25 26-8 24 30 33-15 27 20 40-18 30 20" fill="none" stroke="#ffffff" stroke-width="2" stroke-dasharray="4 5" opacity=".9"/>
+    <g fill="#ffffff"><circle cx="938" cy="215" r="3"/><circle cx="988" cy="237" r="3"/><circle cx="1048" cy="242" r="3"/><circle cx="1090" cy="224" r="3"/></g>
+  </g>
+  <circle cx="1010" cy="238" r="116" fill="none" stroke="#ffffff" stroke-width="3" opacity=".9"/>
+
+  <!-- Stars and small data points -->
+  <g fill="#ffffff" opacity=".95">
+    <path d="M170 54l4 11 11 4-11 4-4 11-4-11-11-4 11-4z"/>
+    <path d="M320 95l3 8 8 3-8 3-3 8-3-8-8-3 8-3z"/>
+    <path d="M690 54l3 9 9 3-9 3-3 9-3-9-9-3 9-3z"/>
+    <circle cx="250" cy="42" r="3"/><circle cx="590" cy="92" r="2.5"/><circle cx="740" cy="160" r="3"/><circle cx="1120" cy="70" r="3"/>
+  </g>
+  <g fill="#287da5" opacity=".65"><circle cx="135" cy="150" r="3"/><circle cx="420" cy="55" r="2.5"/><circle cx="560" cy="230" r="3"/><circle cx="770" cy="270" r="2.5"/></g>
+
+  <!-- Title -->
+  <g font-family="Inter, Segoe UI, Arial, sans-serif">
+    <text x="76" y="139" fill="#124d70" font-size="17" font-weight="700" letter-spacing="4">GIS  •  REMOTE SENSING  •  EARTH OBSERVATION</text>
+    <text x="72" y="207" fill="#103d5a" font-size="54" font-weight="800" letter-spacing="-1.5">USMAN ABBAS</text>
+    <text x="77" y="246" fill="#1d668b" font-size="21" font-weight="600">Geospatial Modeling &amp; Spatial Intelligence</text>
+    <path d="M78 270H535" stroke="#ffffff" stroke-width="3" stroke-linecap="round" opacity=".9"/>
+    <text x="78" y="300" fill="#245f7c" font-size="14" font-weight="500" letter-spacing="1.2">SATELLITE DATA  ·  GIS ANALYTICS  ·  DRONE MAPPING  ·  LiDAR</text>
+  </g>
 </svg>
