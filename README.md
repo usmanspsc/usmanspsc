@@ -81,6 +81,7 @@ Areas of work include multispectral drone mapping, LiDAR data processing, satell
 
 | Project | Overview | Tools | Repository / Demo |
 |---|---|---|---|
+| **Lahore Property Valuation Map** | Interactive map of the FBR notified valuation rates for Lahore, by Union Council and Town, built with a Python pipeline that reads the rates from the FBR notification. | Python · GeoPandas · Leaflet | [GitHub Repository](https://github.com/usmanspsc/Lahore-FBR-Valuation-Map) · [Live Demo](https://usmanspsc.github.io/Lahore-FBR-Valuation-Map/) |
 | **Balochistan School Analysis by Python** | Python-based exploration and spatial analysis of school data in Balochistan, including data preparation, analysis and visual outputs. | Python · GeoPandas · Folium | [GitHub Repository](https://github.com/usmanspsc/Balochistan-School-Analysis-by-Python) · [Live Demo](https://usmanspsc.github.io/Balochistan-School-Analysis-by-Python/) |
 
 <!-- Add future projects as new rows using the same four-column structure. -->

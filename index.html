@@ -165,8 +165,21 @@ footer{border-top:1px solid var(--line);padding:20px 0 34px;color:var(--mute);fo
   </section>
 
   <section id="work">
-    <h2>Project</h2>
+    <h2>Projects</h2>
     <div class="proj">
+      <div>
+        <h3>Lahore Property Valuation Map</h3>
+        <p>An interactive map of the FBR notified valuation rates for Lahore, by Union Council and Town. A Python pipeline reads the rates from the FBR notification and links each area to its Union Council by mouza name or geocoded location.</p>
+        <p style="color:var(--mute)">Python, GeoPandas, Leaflet</p>
+        <a class="btn primary" href="https://usmanspsc.github.io/Lahore-FBR-Valuation-Map/">Open the live map</a>
+        <a class="btn" href="https://github.com/usmanspsc/Lahore-FBR-Valuation-Map">View the code</a>
+      </div>
+      <div class="nums">
+        <div class="num">1,366<span>FBR rate entries</span></div>
+        <div class="num">277<span>Union Council areas, 176 with a residential rate</span></div>
+      </div>
+    </div>
+    <div class="proj" style="margin-top:22px">
       <div>
         <h3>Balochistan School Analysis</h3>
         <p>A spatial join of school locations and Union Council boundaries. It counts schools in every UC, finds the UCs with none, checks the counts against existing data and publishes an interactive map.</p>
