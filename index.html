@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Usman Abbas | GIS Professional</title>
-<meta name="description" content="Portfolio of Usman Abbas, GIS professional in Lahore: geospatial modeling, remote sensing, drone and LiDAR mapping, Python.">
+<meta name="description" content="Portfolio of Usman Abbas, GIS professional in Lahore: geospatial modeling, remote sensing, forest and drone mapping, Python.">
 <style>
 :root{
   --bg:#F2F5F3; --ink:#13261F; --mute:#52665E; --line:#CFD9D3; --panel:#FFFFFF;
@@ -91,14 +91,14 @@ footer{border-top:1px solid var(--line);padding:20px 0 34px;color:var(--mute);fo
 <div class="wrap">
   <nav>
     <b>Usman Abbas</b>
-    <div><a href="#experience">Experience</a><a href="#work">Project</a><a href="#skills">Skills</a><a href="#contact">Contact</a></div>
+    <div><a href="#experience">Experience</a><a href="#work">Projects</a><a href="#skills">Skills</a><a href="#contact">Contact</a></div>
   </nav>
 
   <header class="hero">
     <h1>Usman Abbas</h1>
-    <p class="lead">I turn drone, LiDAR and satellite data into maps that planners can act on.</p>
-    <p class="sub">Assistant Director, Geospatial Modeling at the Forestry, Wildlife &amp; Fisheries Department, Punjab. Over six years of spatial analysis, remote sensing and field data work in Lahore.</p>
-    <a class="btn primary" href="#work">See my project</a>
+    <p class="lead">I turn drone, field and satellite data into maps that planners can act on.</p>
+    <p class="sub">Assistant Director, Geospatial Modeling at the Forestry, Wildlife &amp; Fisheries Department, Punjab. Eight years of spatial analysis, remote sensing and field data work in Lahore.</p>
+    <a class="btn primary" href="#work">See my projects</a>
     <a class="btn" href="mailto:Usmanspsc@gmail.com">Email me</a>
 
     <div class="mapbox">
@@ -127,7 +127,10 @@ footer{border-top:1px solid var(--line);padding:20px 0 34px;color:var(--mute);fo
           <p class="where">Forestry, Wildlife &amp; Fisheries Department, Punjab</p>
           <ul>
             <li>Lead geospatial modeling that supports conservation and management decisions.</li>
-            <li>Direct field data acquisition with multispectral drones and LiDAR to build elevation and land cover models.</li>
+            <li>Mapped about 300,000 acres of Punjab’s forests in a team of four, surveying boundaries and compartments with handheld GPS.</li>
+            <li>Build the forest compartment geodatabase: species, planting scheme and year, planted and blank area, and water source.</li>
+            <li>Mapped about 200,000 of these acres in Bahawalpur with a multispectral drone and classified the imagery in eCognition.</li>
+            <li>Map forest fires every summer fire season with a drone, Agisoft and ArcMap, and monitor new plantations and nurseries.</li>
             <li>Wrote the GIS protocols that keep the department’s spatial data standardized and reliable.</li>
           </ul>
         </div>
@@ -168,6 +171,19 @@ footer{border-top:1px solid var(--line);padding:20px 0 34px;color:var(--mute);fo
     <h2>Projects</h2>
     <div class="proj">
       <div>
+        <h3>Multan Plantation Mapping</h3>
+        <p>An interactive map of places in Multan that changed from open land or crop to year-round green cover between 2017 and 2026. A Python pipeline compares monthly Sentinel-2 images. The sites are satellite-detected, not field-verified.</p>
+        <p style="color:var(--mute)">Python, Rasterio, GeoPandas, Sentinel-2, Leaflet</p>
+        <a class="btn primary" href="https://usmanspsc.github.io/Multan-Plantation-Mapping/">Open the live map</a>
+        <a class="btn" href="https://github.com/usmanspsc/Multan-Plantation-Mapping">View the code</a>
+      </div>
+      <div class="nums">
+        <div class="num">110<span>candidate sites, about 283 hectares</span></div>
+        <div class="num">120<span>monthly Sentinel-2 images</span></div>
+      </div>
+    </div>
+    <div class="proj" style="margin-top:22px">
+      <div>
         <h3>Lahore Property Valuation Map</h3>
         <p>An interactive map of the FBR notified valuation rates for Lahore, by Union Council and Town. A Python pipeline reads the rates from the FBR notification and links each area to its Union Council by mouza name or geocoded location.</p>
         <p style="color:var(--mute)">Python, GeoPandas, Leaflet</p>
@@ -192,6 +208,19 @@ footer{border-top:1px solid var(--line);padding:20px 0 34px;color:var(--mute);fo
         <div class="num">592<span>Union Councils</span></div>
       </div>
     </div>
+    <div class="proj" style="margin-top:22px">
+      <div>
+        <h3>Pakistan Income Tax Map 2018</h3>
+        <p>An interactive 3D map of income tax paid by district, for individuals and companies, in English and Urdu. This is a draft: most company locations are not yet verified.</p>
+        <p style="color:var(--mute)">MapLibre GL JS, JavaScript, GeoJSON</p>
+        <a class="btn primary" href="https://usmanspsc.github.io/Pakistan_Tax_Map_2018/">Open the live map</a>
+        <a class="btn" href="https://github.com/usmanspsc/Pakistan_Tax_Map_2018">View the code</a>
+      </div>
+      <div class="nums">
+        <div class="num">Rs 499.2 bn<span>tax paid by companies</span></div>
+        <div class="num">Rs 318.9 bn<span>tax paid by individuals</span></div>
+      </div>
+    </div>
   </section>
 
   <section id="skills">
@@ -205,9 +234,9 @@ footer{border-top:1px solid var(--line);padding:20px 0 34px;color:var(--mute);fo
     </div>
     <div class="skills">
       <span class="skill" data-c="gis">ArcGIS Pro</span><span class="skill" data-c="gis">ArcMap</span><span class="skill" data-c="gis">ArcGIS Online</span><span class="skill" data-c="gis">QGIS</span><span class="skill" data-c="gis">Google Earth Engine</span>
-      <span class="skill" data-c="rs">ERDAS Imagine</span><span class="skill" data-c="rs">SNAP</span><span class="skill" data-c="rs">Drone mapping</span><span class="skill" data-c="rs">LiDAR processing</span><span class="skill" data-c="rs">Image processing</span>
+      <span class="skill" data-c="rs">ERDAS Imagine</span><span class="skill" data-c="rs">SNAP</span><span class="skill" data-c="rs">Drone mapping</span><span class="skill" data-c="rs">eCognition</span><span class="skill" data-c="rs">Agisoft</span><span class="skill" data-c="rs">Forest fire mapping</span><span class="skill" data-c="rs">Image processing</span>
       <span class="skill" data-c="code">Python</span><span class="skill" data-c="code">GeoPandas</span><span class="skill" data-c="code">Folium</span><span class="skill" data-c="code">MATLAB</span><span class="skill" data-c="code">SQL</span>
-      <span class="skill" data-c="core">Spatial analysis</span><span class="skill" data-c="core">Cartography</span><span class="skill" data-c="core">Georeferencing</span><span class="skill" data-c="core">Cadastral mapping</span><span class="skill" data-c="core">Digitization</span><span class="skill" data-c="core">Quality control</span>
+      <span class="skill" data-c="core">Forest compartment survey</span><span class="skill" data-c="core">Spatial analysis</span><span class="skill" data-c="core">Cartography</span><span class="skill" data-c="core">Georeferencing</span><span class="skill" data-c="core">Cadastral mapping</span><span class="skill" data-c="core">Digitization</span><span class="skill" data-c="core">Quality control</span>
     </div>
   </section>
 
@@ -221,7 +250,7 @@ footer{border-top:1px solid var(--line);padding:20px 0 34px;color:var(--mute);fo
 
   <section class="contact" id="contact">
     <h2>Let’s talk about your spatial data</h2>
-    <p>I’m based in Lahore, Pakistan. Write to me about GIS, drone and LiDAR mapping, Google Earth Engine or Python for geospatial work.</p>
+    <p>I’m based in Lahore, Pakistan. Write to me about GIS, forest and drone mapping, Google Earth Engine or Python for geospatial work.</p>
     <button class="btn primary" id="copy" type="button">Copy email address</button>
     <a class="btn" href="https://github.com/usmanspsc">GitHub</a>
     <a class="btn" href="https://www.linkedin.com/in/usman-abbas-495b8b126/">LinkedIn</a>
